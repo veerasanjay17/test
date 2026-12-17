@@ -1,0 +1,77 @@
+<html>
+<head>
+    <title>1a</title>
+    <style>
+    p{
+        color: blue;
+    }
+
+    #unique{
+        color: red;
+    }
+
+    .ordered{
+        color: green;
+    }
+
+    .unordered:hover{
+        color: yellow;
+    }
+
+    .nested{
+        color: orange;
+    }
+
+    a[href*="http"]{
+        color: purple;
+    }
+    h1::before{
+        content:'★';
+    }
+    ul.nested li:nth-child(odd){
+        color:cyan
+    }
+    </style>
+</head>
+<body>
+    <div>
+    <h1>this is heading 1</h1>
+    <div id="unique">
+    <p>ordered list</p>
+    <ol class="ordered">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ol>
+    </div>
+    <div>
+    <p>unordered list</p>
+    <ul class="unordered">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ul>
+    </div>
+    <div>
+    <p>nested list</p>
+    <ul class="nested">
+        <li>Fruits
+            <ol>
+                <li>Apple</li>
+                <li>Mango</li>
+                <li>Orange</li>
+            </ol>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Potato</li>
+                <li>Carrot</li>
+                <li>Tomato</li>
+            </ul>
+        </li>
+    </ul>
+    </div>
+    </div>
+    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShjxKTaqlff-9L_WfI6vd9vm2WA4wEtLgX02dGxb-7_g&s=10" height="200" width="200">this is the attribute styles component</a>
+</body>
+</html>

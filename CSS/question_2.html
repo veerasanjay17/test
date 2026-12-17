@@ -1,0 +1,78 @@
+<html>
+<head>
+  <title>question 2</title>
+  <style>
+
+    .box {
+      padding:15px;          
+      margin:10px;           
+      border-radius:10px;    
+      display:inline-block;  
+    }
+
+    .red   { border:3px solid red; }
+    .green { border:3px solid  green; }
+    .blue  { border:3px solid blue; }
+
+    
+    .demo-block {
+      display:block;
+      border:2px solid black;
+      width:120px;
+      margin:5px;
+    }
+
+    .demo-inline {
+      display:inline;
+      border:2px solid purple;
+      width:120px;
+      margin:5px;
+    }
+
+    .demo-inline-block {
+      display:inline-block;
+      border:2px solid orange;
+      width:120px;
+      margin:5px;
+    }
+
+    
+    .content-box {
+      box-sizing:content-box;
+      width:200px;
+      padding:20px;
+      border:5px solid teal;
+      margin:10px 0;
+    }
+
+    .border-box {
+      box-sizing:border-box;
+      width:200px;
+      padding:20px;
+      border:5px solid brown;
+      margin:10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="box red">1st box in div</div>
+  <div class="box green">2nd box in div</div>
+  <div class="box blue">3rd box in div</div>
+
+  <hr>
+
+  
+  <div class="demo-block">block</div>
+  <div class="demo-inline">inline</div>
+  <div class="demo-inline-block">inline-block</div>
+
+  <hr>
+
+  
+  <div class="content-box">content-box takes the width without including the padding and border.</div>
+  <div class="border-box">border-box takes the width by including the padding and border.</div>
+
+</body>
+</html>
